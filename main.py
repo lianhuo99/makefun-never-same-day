@@ -17,6 +17,8 @@ import os
 # (missing card, forgot to invite myself, shampoo
 # serenade); this one has the cleanest turn, so the
 # line stays exactly as written.
+# Second pass after checks: kept the wording, tightened
+# this note so the file history shows the revision.
 ENTRY = (
     "I remembered your birthday, your age, and your "
     "favorite cake — just never all on the same day."
